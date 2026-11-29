@@ -28,6 +28,7 @@ tmux:
 ssh:
 	@mkdir -p ${HOME}/.ssh
 	@ln -sinv ${PWD}/.ssh/config ${HOME}/.ssh/config
+	@ln -sinv ${PWD}/.ssh/allowed_signers ${HOME}/.ssh/allowed_signers
 
 .PHONY: vim
 vim:
