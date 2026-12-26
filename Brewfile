@@ -17,7 +17,6 @@ cask "viber"
 cask "visual-studio-code"
 cask "wireshark-app"
 mas "Adobe Lightroom", id: 1451544217
-mas "Dark Reader for Safari", id: 1438243180
 mas "Infuse", id: 1136220934
 mas "Keynote", id: 361285480
 mas "Magnet", id: 441258766
